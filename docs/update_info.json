@@ -1,7 +1,7 @@
 {
-    "content": "1. Improved frame pacing at higher emulation speeds.\n2. Added support for external GXA audio packs.\n3. Improved cartridge features, including rumble and gyroscope support.\n4. Improved button vibration feedback.\n5. Improved game audio compatibility.",
-    "versionCode": 1850,
-    "versionName": "1.8.5",
-    "md5": "277b6d8db94d08528f86f984de436233",
-    "apkUrl": "https://github.com/yozan233/yogbaLibretroDroid/releases/download/v1.8.5/yoGBA_v1.8.5.apk"
+    "content": "1. Added cheat code search\n2. Fixed the title bar being obscured in game mode on some devices\n3. Improved emulator compatibility and fault tolerance",
+    "versionCode": 1860,
+    "versionName": "1.8.6",
+    "md5": "346906fe423c8ee7ee26116d04263d36",
+    "apkUrl": "https://github.com/yozan233/yogbaLibretroDroid/releases/download/v1.8.6/yoGBA_v1.8.6.apk"
 }
