@@ -1,9 +1,9 @@
 {
-    "content": "1. 新增作弊码搜索功能\n2. 修复部分机型在游戏模式时标题栏被遮挡\n3. 优化模拟器容错的兼容性",
-    "versionCode": 1860,
-    "versionName": "1.8.6",
-    "md5": "346906fe423c8ee7ee26116d04263d36",
+    "content": "1. 开放GB/GBC支持\n2. 优化模拟器容错的兼容性3. 新增按键多层样式支持\n4. 优化模拟器音视频渲染性能\n5. 修复SRAM 64KB电池存档bug\n6. 支持外置GXA音效包1.3版本规范",
+    "versionCode": 1870,
+    "versionName": "1.8.7",
+    "md5": "af4a33358c5d82a575d1ff984aa1d097",
     "lzParser": "1a3cd61215bf8c57b8431b029c88329d.js",
-    "apkUrl": "https://wwaqs.lanzouv.com/i0ZBL4infncb",
-    "apkUrlMine": "https://peketools.top/files/apk/%E6%82%A0GBA%E6%A8%A1%E6%8B%9F%E5%99%A8_v1.8.6.apk"
+    "apkUrl": "https://wwaqs.lanzouy.com/ipVdr4le7e0b",
+    "apkUrlMine": "https://peketools.top/files/apk/%E6%82%A0GBA%E6%A8%A1%E6%8B%9F%E5%99%A8_v1.8.7.apk"
 }
